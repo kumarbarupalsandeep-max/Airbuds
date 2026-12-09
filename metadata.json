@@ -1,0 +1,6 @@
+{
+  "name": "AirPods Pro — 3D Product Experience",
+  "description": "Cinematic 3D product landing page for AirPods Pro featuring interactive Three.js models, studio PBR lighting, and spatial audio showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
